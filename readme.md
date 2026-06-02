@@ -210,6 +210,3 @@ The application provides:
 
 ---
 
-## Author
-
-Developed as an Operations Research and Logistics Optimization project using Python, PyQt5, and Gurobi.
